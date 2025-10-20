@@ -19,6 +19,9 @@ This project is a Java Spring Boot application that provides a REST API for mana
 3.  Run the `DemoApplication.java` file to start the server. The application will be available on `http://localhost:8080`.
 
 ---
+## Task objects stored in MongoDB database.
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7b1bdcbf-821e-4fd8-bb30-1e0421989679" />
+
 
 ## API Endpoints and Testing
 
